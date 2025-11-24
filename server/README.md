@@ -27,16 +27,8 @@ docker build -t yt-downloader-server:latest ./server
 docker run -p 3000:3000 yt-downloader-server:latest
 ```
 
-Deploy to Fly.io (quick steps)
-1. Install Fly CLI: https://fly.io/docs/hands-on/install-flyctl/
-2. Login and launch:
-```bash
-fly auth login
-cd server
-fly launch
-# follow prompts (choose app name, region). fly will detect Dockerfile.
-fly deploy
-```
+Deploy to Dokploy (quick steps)
+
 3. After deploy, use the app's URL as `BACKEND_URL` in the mobile client.
 
 Security / Production notes
